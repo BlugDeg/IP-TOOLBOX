@@ -2,9 +2,7 @@
 
 A small widget for the Windows 11 taskbar that shows your **local IPv4 address**, right next to the notification area (left of the `^` arrow).
 
-```
-[ WLAN 192.168.1.23 ]  ^  🔵  🔊  🔋   08:47
-```
+![IP-TOOLBOX in the Windows 11 taskbar](docs/screenshot.png)
 
 - Finds the arrow on its own, so it moves along when tray icons are added or removed.
 - Shows which adapter the IP belongs to: `WLAN`, `LAN`, `VPN` or `VM`.
